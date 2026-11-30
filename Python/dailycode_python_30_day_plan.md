@@ -20,7 +20,7 @@
 Use the checkboxes below to track your 30-day consistency. GitHub will let you tick each item directly in this README.
 
 - [x] Day 01
-- [ ] Day 02
+- [x] Day 02
 - [ ] Day 03
 - [ ] Day 04
 - [ ] Day 05
