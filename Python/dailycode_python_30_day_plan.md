@@ -21,10 +21,10 @@ Use the checkboxes below to track your 30-day consistency. GitHub will let you t
 
 - [x] Day 01
 - [x] Day 02
-- [ ] Day 03
-- [ ] Day 04
-- [ ] Day 05
-- [ ] Day 06
+- [x] Day 03
+- [x] Day 04
+- [x] Day 05
+- [x] Day 06
 - [ ] Day 07
 - [ ] Day 08
 - [ ] Day 09
@@ -54,37 +54,37 @@ Use the checkboxes below to track your 30-day consistency. GitHub will let you t
 
 ## Week 1 — Python Fundamentals
 
-- [ ] **Day 01 — Python Setup and Execution**
+- [x] **Day 01 — Python Setup and Execution**
   - Understand Python, the interpreter, scripts and the interactive shell.
   - Check the installed Python version; run a `.py` file.
   - Learn indentation, comments, `print()` and `input()`.
   - **Practice:** Build a program that collects a name, age and city, then prints an introduction.
 
-- [ ] **Day 02 — Variables and Data Types**
+- [x] **Day 02 — Variables and Data Types**
   - Variables, naming conventions and dynamic typing.
   - `int`, `float`, `str`, `bool` and `None`.
   - `type()` and type conversion using `int()`, `float()`, `str()` and `bool()`.
   - **Practice:** Create a marks and percentage calculator.
 
-- [ ] **Day 03 — Operators and Expressions**
+- [x] **Day 03 — Operators and Expressions**
   - Arithmetic, comparison, assignment and logical operators.
   - Membership (`in`) and identity (`is`) operators.
   - Operator precedence and expression evaluation.
   - **Practice:** Create a basic calculator and an even/odd checker.
 
-- [ ] **Day 04 — Conditional Statements**
+- [x] **Day 04 — Conditional Statements**
   - `if`, `elif`, `else` and nested conditions.
   - Truthy and falsy values.
   - Conditional expressions.
   - **Practice:** Build a grade calculator and a greatest-of-three-numbers program.
 
-- [ ] **Day 05 — Loops**
+- [x] **Day 05 — Loops**
   - `for`, `while` and `range()`.
   - `break`, `continue`, `pass` and nested loops.
   - Loop `else`.
   - **Practice:** Write a multiplication table, factorial, prime-number checker and pattern programs.
 
-- [ ] **Day 06 — Strings**
+- [x] **Day 06 — Strings**
   - String indexing, slicing and immutability.
   - Common methods: `split()`, `join()`, `strip()`, `replace()`, `find()`, `startswith()` and `endswith()`.
   - f-strings and string formatting.
