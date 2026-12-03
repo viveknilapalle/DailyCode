@@ -26,7 +26,7 @@ Use the checkboxes below to track your 30-day consistency. GitHub will let you t
 - [x] Day 05
 - [x] Day 06
 - [x] Day 07
-- [ ] Day 08
+- [x] Day 08
 - [ ] Day 09
 - [ ] Day 10
 - [ ] Day 11
@@ -98,7 +98,7 @@ Use the checkboxes below to track your 30-day consistency. GitHub will let you t
   - `append()`, `extend()`, `insert()`, `remove()`, `pop()` and `sort()`.
   - **Practice:** Build an expense list and calculate its total, average, minimum and maximum.
 
-- [ ] **Day 08 — Tuples and Sets**
+- [x] **Day 08 — Tuples and Sets**
   - Tuple creation, packing and unpacking.
   - Set uniqueness and union, intersection, difference and symmetric difference.
   - `frozenset` and choosing between lists, tuples and sets.
