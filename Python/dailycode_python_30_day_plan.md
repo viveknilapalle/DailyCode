@@ -27,8 +27,8 @@ Use the checkboxes below to track your 30-day consistency. GitHub will let you t
 - [x] Day 06
 - [x] Day 07
 - [x] Day 08
-- [ ] Day 09
-- [ ] Day 10
+- [x] Day 09
+- [x] Day 10
 - [ ] Day 11
 - [ ] Day 12
 - [ ] Day 13
@@ -104,13 +104,13 @@ Use the checkboxes below to track your 30-day consistency. GitHub will let you t
   - `frozenset` and choosing between lists, tuples and sets.
   - **Practice:** Remove duplicates and find common elements between two lists.
 
-- [ ] **Day 09 — Dictionaries**
+- [x] **Day 09 — Dictionaries**
   - Key-value storage, lookup, insertion, update and deletion.
   - `keys()`, `values()`, `items()`, `get()`, `update()` and `setdefault()`.
   - Nested dictionaries and iteration.
   - **Practice:** Build a student marks register and a word-frequency counter.
 
-- [ ] **Day 10 — Comprehensions and Unpacking**
+- [x] **Day 10 — Comprehensions and Unpacking**
   - List, set and dictionary comprehensions.
   - Generator expressions (introduction).
   - Iterable unpacking, `enumerate()` and `zip()`.
