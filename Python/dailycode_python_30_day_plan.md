@@ -29,7 +29,7 @@ Use the checkboxes below to track your 30-day consistency. GitHub will let you t
 - [x] Day 08
 - [x] Day 09
 - [x] Day 10
-- [ ] Day 11
+- [x] Day 11
 - [ ] Day 12
 - [ ] Day 13
 - [ ] Day 14
@@ -116,7 +116,7 @@ Use the checkboxes below to track your 30-day consistency. GitHub will let you t
   - Iterable unpacking, `enumerate()` and `zip()`.
   - **Practice:** Filter and transform a collection; combine two lists into a dictionary.
 
-- [ ] **Day 11 — Built-in Functions**
+- [x] **Day 11 — Built-in Functions**
   - `len()`, `sum()`, `min()`, `max()`, `sorted()` and `reversed()`.
   - `any()`, `all()`, `map()` and `filter()`.
   - `abs()`, `round()`, `divmod()` and `isinstance()`.
