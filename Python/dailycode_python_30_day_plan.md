@@ -30,8 +30,8 @@ Use the checkboxes below to track your 30-day consistency. GitHub will let you t
 - [x] Day 09
 - [x] Day 10
 - [x] Day 11
-- [ ] Day 12
-- [ ] Day 13
+- [x] Day 12
+- [x] Day 13
 - [ ] Day 14
 - [ ] Day 15
 - [ ] Day 16
@@ -122,7 +122,7 @@ Use the checkboxes below to track your 30-day consistency. GitHub will let you t
   - `abs()`, `round()`, `divmod()` and `isinstance()`.
   - **Practice:** Solve small data-processing tasks using built-in functions.
 
-- [ ] **Day 12 — Mutability, References and Copying**
+- [x] **Day 12 — Mutability, References and Copying**
   - Mutable vs immutable objects.
   - Object references and aliasing.
   - Shallow copy vs deep copy using `copy`.
@@ -131,7 +131,7 @@ Use the checkboxes below to track your 30-day consistency. GitHub will let you t
 
 ## Week 3 — Functions, Modules, Errors and Files
 
-- [ ] **Day 13 — Functions**
+- [x] **Day 13 — Functions**
   - Defining and calling functions.
   - Parameters, arguments, return values and scope.
   - Positional, keyword and default arguments.
