@@ -32,9 +32,9 @@ Use the checkboxes below to track your 30-day consistency. GitHub will let you t
 - [x] Day 11
 - [x] Day 12
 - [x] Day 13
-- [ ] Day 14
-- [ ] Day 15
-- [ ] Day 16
+- [x] Day 14
+- [x] Day 15
+- [x] Day 16
 - [ ] Day 17
 - [ ] Day 18
 - [ ] Day 19
@@ -137,13 +137,13 @@ Use the checkboxes below to track your 30-day consistency. GitHub will let you t
   - Positional, keyword and default arguments.
   - **Practice:** Build a calculator using reusable functions.
 
-- [ ] **Day 14 — Advanced Function Arguments**
+- [x] **Day 14 — Advanced Function Arguments**
   - `*args` and `**kwargs`.
   - Argument unpacking, lambda expressions and docstrings.
   - Keyword-only and positional-only parameters (introduction).
   - **Practice:** Write a reusable report-summary function.
 
-- [ ] **Day 15 — Modules, Packages and Virtual Environments**
+- [x] **Day 15 — Modules, Packages and Virtual Environments**
   - Modules, packages and import styles.
   - Create and import your own modules.
   - `if __name__ == "__main__":`.
@@ -151,7 +151,7 @@ Use the checkboxes below to track your 30-day consistency. GitHub will let you t
   - `pip` and virtual environments using `venv`.
   - **Practice:** Split a calculator into multiple modules and run it in a virtual environment.
 
-- [ ] **Day 16 — Exception Handling**
+- [x] **Day 16 — Exception Handling**
   - Syntax, runtime and logical errors.
   - `try`, `except`, `else` and `finally`.
   - Catch specific exceptions and raise errors with `raise`.
