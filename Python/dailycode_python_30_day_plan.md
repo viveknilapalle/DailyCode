@@ -35,7 +35,7 @@ Use the checkboxes below to track your 30-day consistency. GitHub will let you t
 - [x] Day 14
 - [x] Day 15
 - [x] Day 16
-- [ ] Day 17
+- [x] Day 17
 - [ ] Day 18
 - [ ] Day 19
 - [ ] Day 20
@@ -158,7 +158,7 @@ Use the checkboxes below to track your 30-day consistency. GitHub will let you t
   - Custom exceptions (introduction).
   - **Practice:** Handle invalid input and missing-file errors safely.
 
-- [ ] **Day 17 — File Handling**
+- [x] **Day 17 — File Handling**
   - Read and write text files.
   - File modes: `r`, `w`, `a`, `x` and binary mode.
   - Use `with` to manage files safely.

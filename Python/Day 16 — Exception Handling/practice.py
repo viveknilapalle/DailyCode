@@ -683,7 +683,7 @@ def q35():
 @question(36, "Catching Exception vs a specific exception")
 def q36():
     def convert(text):
-        return int(txt)        # bug: 'txt' is a typo, so this raises NameError
+        return int(txt)         # bug: 'txt' is a typo, so this raises NameError
 
     print("1) Broad 'except Exception' hides the programming bug:")
     try:
