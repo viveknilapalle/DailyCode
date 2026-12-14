@@ -36,8 +36,8 @@ Use the checkboxes below to track your 30-day consistency. GitHub will let you t
 - [x] Day 15
 - [x] Day 16
 - [x] Day 17
-- [ ] Day 18
-- [ ] Day 19
+- [x] Day 18
+- [x] Day 19
 - [ ] Day 20
 - [ ] Day 21
 - [ ] Day 22
@@ -165,7 +165,7 @@ Use the checkboxes below to track your 30-day consistency. GitHub will let you t
   - Encoding and file paths.
   - **Practice:** Create a simple notes or expense file and read its contents.
 
-- [ ] **Day 18 — JSON and CSV**
+- [x] **Day 18 — JSON and CSV**
   - JSON and Python data conversion.
   - `json.load()`, `loads()`, `dump()` and `dumps()`.
   - Read and write CSV files with the `csv` module.
@@ -174,7 +174,7 @@ Use the checkboxes below to track your 30-day consistency. GitHub will let you t
 
 ## Week 4 — Practical Python Standard-Library Modules
 
-- [ ] **Day 19 — `os`, `pathlib` and `shutil`**
+- [x] **Day 19 — `os`, `pathlib` and `shutil`**
   - Work with the operating system and directories.
   - `os.getcwd()`, `os.listdir()`, `os.makedirs()` and environment variables.
   - Use `pathlib.Path` to build, join and inspect paths.
