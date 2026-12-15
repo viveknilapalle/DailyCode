@@ -38,7 +38,7 @@ Use the checkboxes below to track your 30-day consistency. GitHub will let you t
 - [x] Day 17
 - [x] Day 18
 - [x] Day 19
-- [ ] Day 20
+- [x] Day 20
 - [ ] Day 21
 - [ ] Day 22
 - [ ] Day 23
@@ -181,7 +181,7 @@ Use the checkboxes below to track your 30-day consistency. GitHub will let you t
   - Use `shutil` to copy and move files.
   - **Practice:** Build a folder organizer that sorts files by extension. Test it in a temporary directory.
 
-- [ ] **Day 20 — `datetime` and `time`**
+- [x] **Day 20 — `datetime` and `time`**
   - Dates, times, datetimes and durations.
   - `datetime`, `timedelta`, `strptime()` and `strftime()`.
   - `time.sleep()`, `time.time()` and `time.perf_counter()`.

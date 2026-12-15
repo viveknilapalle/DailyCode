@@ -10,9 +10,6 @@ exceptions_practice.py
   E - Custom exceptions & propagation (Q30-36)
   F - Practical application           (Q37-44)
 
-Most demos use sample data and print their results. Q9, Q10, Q11, Q37, Q38 and
-Q40 ask for keyboard input. Run the file, type a question number (1-44),
-'m' for the menu, or 0 to quit. Needs Python 3.8 or newer.
 """
 
 import logging

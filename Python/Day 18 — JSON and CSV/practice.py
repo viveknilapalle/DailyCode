@@ -7,10 +7,6 @@ json_csv_practice.py
   B - CSV basics             (Q16-30)
   C - JSON and CSV together  (Q31-40)
 
-All files are created inside a folder called "json_csv_files" next to this
-script, so you can open them afterwards. Type 'c' in the menu to delete that
-folder. Run the file, type a question number (1-40), 'm' for the menu, or 0 to
-quit. Q40 is an interactive student record manager. Needs Python 3.8+.
 """
 
 import csv

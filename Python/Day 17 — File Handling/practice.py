@@ -10,10 +10,6 @@ practice.py
   E - Binary files and encoding        (Q35-40)
   F - Exceptions & practical apps      (Q41-50)
 
-All files are created inside a folder called "practice_files" next to this
-script, so you can open and inspect them after each demo. Type 'c' in the menu
-to delete that folder. Run the file, type a question number (1-50), 'm' for the
-menu, or 0 to quit. Needs Python 3.8 or newer.
 """
 
 import io
