@@ -39,7 +39,7 @@ Use the checkboxes below to track your 30-day consistency. GitHub will let you t
 - [x] Day 18
 - [x] Day 19
 - [x] Day 20
-- [ ] Day 21
+- [x] Day 21
 - [ ] Day 22
 - [ ] Day 23
 - [ ] Day 24
@@ -188,7 +188,7 @@ Use the checkboxes below to track your 30-day consistency. GitHub will let you t
   - Understand when to use `datetime` versus `time`.
   - **Practice:** Build an age/date calculator and measure a program's execution time.
 
-- [ ] **Day 21 — `random` and `secrets`**
+- [x] **Day 21 — `random` and `secrets`**
   - `random.randint()`, `choice()`, `shuffle()` and `sample()`.
   - Reproducible results with `random.seed()`.
   - Use `secrets` for security-sensitive tokens; never use `random` for passwords or authentication tokens.
