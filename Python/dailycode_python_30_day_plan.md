@@ -40,7 +40,7 @@ Use the checkboxes below to track your 30-day consistency. GitHub will let you t
 - [x] Day 19
 - [x] Day 20
 - [x] Day 21
-- [ ] Day 22
+- [x] Day 22
 - [ ] Day 23
 - [ ] Day 24
 - [ ] Day 25
@@ -194,7 +194,7 @@ Use the checkboxes below to track your 30-day consistency. GitHub will let you t
   - Use `secrets` for security-sensitive tokens; never use `random` for passwords or authentication tokens.
   - **Practice:** Build a number-guessing game and a random quiz selector.
 
-- [ ] **Day 22 — `math` and `statistics`**
+- [x] **Day 22 — `math` and `statistics`**
   - `ceil()`, `floor()`, `sqrt()`, `factorial()`, `gcd()` and constants such as `pi`.
   - Floating-point precision and rounding.
   - `statistics.mean()`, `median()`, `mode()` and `stdev()`.
