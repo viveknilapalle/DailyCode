@@ -41,7 +41,7 @@ Use the checkboxes below to track your 30-day consistency. GitHub will let you t
 - [x] Day 20
 - [x] Day 21
 - [x] Day 22
-- [ ] Day 23
+- [x] Day 23
 - [ ] Day 24
 - [ ] Day 25
 - [ ] Day 26
@@ -200,7 +200,7 @@ Use the checkboxes below to track your 30-day consistency. GitHub will let you t
   - `statistics.mean()`, `median()`, `mode()` and `stdev()`.
   - **Practice:** Build a basic statistics calculator.
 
-- [ ] **Day 23 — `collections`**
+- [x] **Day 23 — `collections`**
   - `Counter` for frequency counting.
   - `defaultdict` for grouping data.
   - `deque` for efficient operations at both ends.
