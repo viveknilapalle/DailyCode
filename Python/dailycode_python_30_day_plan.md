@@ -42,7 +42,7 @@ Use the checkboxes below to track your 30-day consistency. GitHub will let you t
 - [x] Day 21
 - [x] Day 22
 - [x] Day 23
-- [ ] Day 24
+- [x] Day 24
 - [ ] Day 25
 - [ ] Day 26
 - [ ] Day 27
@@ -207,7 +207,7 @@ Use the checkboxes below to track your 30-day consistency. GitHub will let you t
   - Overview of `namedtuple` and `ChainMap`.
   - **Practice:** Build a word-frequency counter, group records and simulate a queue.
 
-- [ ] **Day 24 — `itertools` and `functools`**
+- [x] **Day 24 — `itertools` and `functools`**
   - `itertools`: `count`, `cycle`, `repeat`, `chain`, `product`, `permutations` and `combinations`.
   - `functools`: `reduce`, `partial` and `lru_cache`.
   - Lazy iteration and memory use.
