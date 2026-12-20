@@ -43,7 +43,7 @@ Use the checkboxes below to track your 30-day consistency. GitHub will let you t
 - [x] Day 22
 - [x] Day 23
 - [x] Day 24
-- [ ] Day 25
+- [x] Day 25
 - [ ] Day 26
 - [ ] Day 27
 - [ ] Day 28
@@ -215,7 +215,7 @@ Use the checkboxes below to track your 30-day consistency. GitHub will let you t
 
 ## Week 5 — Project-Ready Python
 
-- [ ] **Day 25 — `re`, `sys` and Environment Variables**
+- [x] **Day 25 — `re`, `sys` and Environment Variables**
   - Regular expressions: `search()`, `match()`, `findall()` and `sub()`.
   - `sys.argv`, `sys.exit()` and `sys.path` (overview).
   - Read configuration using `os.environ` and `os.getenv()`.
