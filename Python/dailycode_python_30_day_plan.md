@@ -44,7 +44,7 @@ Use the checkboxes below to track your 30-day consistency. GitHub will let you t
 - [x] Day 23
 - [x] Day 24
 - [x] Day 25
-- [ ] Day 26
+- [x] Day 26
 - [ ] Day 27
 - [ ] Day 28
 - [ ] Day 29
@@ -222,7 +222,7 @@ Use the checkboxes below to track your 30-day consistency. GitHub will let you t
   - Keep passwords, tokens and secrets out of source code.
   - **Practice:** Validate simple input formats and load configuration from environment variables.
 
-- [ ] **Day 26 — Logging and Command-Line Programs**
+- [x] **Day 26 — Logging and Command-Line Programs**
   - Why application logging is preferable to relying on `print()`.
   - Logging levels: DEBUG, INFO, WARNING, ERROR and CRITICAL.
   - Log formatting and writing logs to a file.
