@@ -46,7 +46,7 @@ Use the checkboxes below to track your 30-day consistency. GitHub will let you t
 - [x] Day 25
 - [x] Day 26
 - [x] Day 27
-- [ ] Day 28
+- [x] Day 28
 - [ ] Day 29
 - [ ] Day 30
 
@@ -236,7 +236,7 @@ Use the checkboxes below to track your 30-day consistency. GitHub will let you t
   - Composition and special methods such as `__str__` and `__repr__`.
   - **Practice:** Model a bank account or library system.
 
-- [ ] **Day 28 — Iterators, Generators, Decorators and Context Managers**
+- [x] **Day 28 — Iterators, Generators, Decorators and Context Managers**
   - Iterable vs iterator; `iter()` and `next()`.
   - Generator functions and `yield`.
   - Decorators and `functools.wraps`.
