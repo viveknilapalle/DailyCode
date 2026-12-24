@@ -47,7 +47,7 @@ Use the checkboxes below to track your 30-day consistency. GitHub will let you t
 - [x] Day 26
 - [x] Day 27
 - [x] Day 28
-- [ ] Day 29
+- [x] Day 29
 - [ ] Day 30
 
 ---
@@ -243,7 +243,7 @@ Use the checkboxes below to track your 30-day consistency. GitHub will let you t
   - Context managers and the `with` statement.
   - **Practice:** Create a record generator and a simple function-timing decorator.
 
-- [ ] **Day 29 — Type Hints, Dataclasses and Testing**
+- [x] **Day 29 — Type Hints, Dataclasses and Testing**
   - Type annotations for variables and functions.
   - Common types: `list`, `dict`, `tuple`, `set` and union types.
   - `dataclasses.dataclass`.
