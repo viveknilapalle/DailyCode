@@ -34,6 +34,18 @@ dailycode/
 │   │   └── practice.py
 │   └── ...
 │
+├── SQL/
+│   ├── SQL_15_DAY_ROADMAP.md
+│   ├── Day-01/
+│   │   ├── notes.md
+│   │   └── practice.sql
+│   ├── Day-02/
+│   │   ├── notes.md
+│   │   └── practice.sql
+│   ├── Day-03/
+│   │   ├── notes.md
+│   │   └── practice.sql
+│   └── ...
 └── DSA/
     ├── DSA_ROADMAP.md
     ├── Day-01/
