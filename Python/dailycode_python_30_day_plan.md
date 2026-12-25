@@ -48,7 +48,7 @@ Use the checkboxes below to track your 30-day consistency. GitHub will let you t
 - [x] Day 27
 - [x] Day 28
 - [x] Day 29
-- [ ] Day 30
+- [x] Day 30
 
 ---
 
@@ -251,7 +251,7 @@ Use the checkboxes below to track your 30-day consistency. GitHub will let you t
   - Assertions, edge cases and test organization.
   - **Practice:** Add type hints and tests to an earlier utility.
 
-- [ ] **Day 30 — Mini Project and Final Revision**
+- [x] **Day 30 — Mini Project and Final Revision**
   - Build a **File-Based Expense Tracker**.
   - Add, list and delete expense records.
   - Store records in JSON or CSV.
